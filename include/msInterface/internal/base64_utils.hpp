@@ -13,6 +13,7 @@
 #define base64_utils_hpp
 
 #include <iostream>
+#include <cstdint>
 
 #include <thirdparty/rapidxml/rapidxml.hpp>
 #include <zlib.h>
